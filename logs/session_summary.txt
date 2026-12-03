@@ -118,3 +118,11 @@ Total Yawns        : 2
 Total Microsleeps  : 2
 High Fatigue Alerts: 1
 
+=== VigilDrive Session Summary ===
+Date               : 2026-12-03 19:12:27
+Average FPS        : 30.0
+Session Duration   : 00:00:36 (36.6 s)
+Total Yawns        : 0
+Total Microsleeps  : 3
+High Fatigue Alerts: 1
+

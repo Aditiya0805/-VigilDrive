@@ -1,0 +1,15 @@
+# Python bytecode & cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+
+# macOS metadata
+.DS_Store
+
+# Opsional: hapus tanda '#' di bawah jika sudah selesai mengumpulkan dataset log
+# logs/*.csv
+# logs/*.txt

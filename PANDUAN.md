@@ -91,7 +91,7 @@ Jika `uv` sudah terpasang di sistem Anda:
 
 1. Masuk ke folder project:
    ```bash
-   cd /Users/aditiyapratama/Downloads/vigildrive
+   cd vigildrive
    ```
 2. Buat ulang virtual environment `.venv` menggunakan Python 3.12 (atau 3.11):
    ```bash
@@ -115,7 +115,7 @@ Jika `uv` sudah terpasang di sistem Anda:
 Pastikan memakai `python3.11` atau `python3.12` (bukan Python 3.9):
 
 ```bash
-cd /Users/aditiyapratama/Downloads/vigildrive
+cd vigildrive
 python3.12 -m venv .venv
 source .venv/bin/activate
 python -m pip install --upgrade pip
