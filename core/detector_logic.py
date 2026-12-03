@@ -110,6 +110,13 @@ class DrowsinessDetector:
         self._calib_pitch.clear()
         self._reset_timers()
 
+    def reset_pitch_baseline(self) -> None:
+        """Re-learn head pitch baseline (e.g. after switching camera angle)."""
+        self.pitch_baseline = None
+        self._pitch_auto.clear()
+        self._pitch_start = None
+        self._pitch_registered = False
+
     def update(self, m, now: Optional[float] = None, fps: float = 0.0) -> DetectionResult:
         """m: FaceMetrics (duck-typed: face_found, ear, mar, pitch_ratio)."""
         now = time.time() if now is None else now

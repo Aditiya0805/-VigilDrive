@@ -137,13 +137,14 @@ python main.py
 ## Cara Menggunakan Aplikasi
 
 1. Jalankan `main.py` hingga jendela **VigilDrive** terbuka.
-2. Klik **Start Camera** untuk menyalakan webcam (default menggunakan kamera indeks `0`).
-3. Klik **Calibrate (3s)** sambil menatap lurus ke kamera dengan mata terbuka normal selama 3 detik agar ambang batas EAR dan posisi kepala disesuaikan dengan wajah Anda.
-4. Uji atau gunakan aplikasi:
+2. Pilih urutan kamera pada dropdown **Camera Source** (misalnya `Camera 0 (...)` atau `Camera 1 (...)`). Klik tombol **↻** jika ingin scan ulang kamera yang baru terhubung/terputus.
+3. Klik **Start Camera** untuk menyalakan webcam. Saat kamera sedang berjalan, Anda tetap bisa mengganti pilihan di **Camera Source** untuk berpindah kamera secara *real-time* (indeks kamera aktif juga tampil sebagai `Cam: <index>` di pojok kiri atas video).
+4. Klik **Calibrate (3s)** sambil menatap lurus ke kamera dengan mata terbuka normal selama 3 detik agar ambang batas EAR dan posisi kepala disesuaikan dengan wajah Anda.
+5. Uji atau gunakan aplikasi:
    - Panel kanan menampilkan **Fatigue Score (%)**, **Microsleep Count**, **Yawn Count**, **Session Duration**, dan daftar **Recent Events**.
    - Aktifkan **Night Mode (CLAHE)** jika kondisi cahaya ruangan/kabin redup.
    - Aktifkan **Mute Alarm** jika ingin menonaktifkan suara alarm tanpa mematikan deteksi.
-5. Klik **Stop Camera** untuk menghentikan kamera dan melihat ringkasan sesi pada panel log (serta menyimpannya ke `logs/session_summary.txt`).
+6. Klik **Stop Camera** untuk menghentikan kamera dan melihat ringkasan sesi pada panel log (serta menyimpannya ke `logs/session_summary.txt`).
 
 ---
 

@@ -53,6 +53,7 @@ class AlarmPlayer:
         self._sound = None
         self._ok = False
         try:
+            # pyrefly: ignore[missing-import]
             import pygame
             pygame.mixer.init()
             self._sound = pygame.mixer.Sound(str(self.wav_path))
@@ -80,6 +81,7 @@ class AlarmPlayer:
         self.stop()
         if self._ok:
             try:
+                # pyrefly: ignore[missing-import]
                 import pygame
                 pygame.mixer.quit()
             except Exception:
