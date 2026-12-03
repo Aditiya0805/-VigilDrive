@@ -1,0 +1,16 @@
+=== VigilDrive Session Summary ===
+Date               : 2026-12-03 18:11:19
+Average FPS        : 28.6
+Session Duration   : 00:00:06 (6.5 s)
+Total Yawns        : 0
+Total Microsleeps  : 0
+High Fatigue Alerts: 0
+
+=== VigilDrive Session Summary ===
+Date               : 2026-12-03 18:12:09
+Average FPS        : 30.6
+Session Duration   : 00:00:37 (37.5 s)
+Total Yawns        : 0
+Total Microsleeps  : 0
+High Fatigue Alerts: 0
+
